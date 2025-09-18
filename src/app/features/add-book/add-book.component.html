@@ -1,0 +1,29 @@
+<div class="form-header">
+  <h3>ADD BOOK</h3> </div>
+<form [formGroup]="bookForm" (ngSubmit)="onSubmit()" class="form-card">
+  <label>
+    Title:
+    <input formControlName="title" type="text" />
+  </label>
+  <label>
+    Author:
+    <input formControlName="author" type="text" />
+  </label>
+  <label>
+    Genre:
+    <input formControlName="genre" type="text" />
+  </label>
+  <label>
+    Published Year:
+    <input type="number" formControlName="publishedYear" />
+  </label>
+  <label>
+    Rating:
+    <input type="number" step="0.1" formControlName="rating" min="0" max="5" />
+  </label>
+  <label>
+    Available:
+    <input type="checkbox" formControlName="available" />
+  </label>
+  <button type="submit" [disabled]="bookForm.invalid">Add Book</button>
+</form>

@@ -1,0 +1,89 @@
+{
+  "books": [
+    {
+      "id": "2200",
+      "title": "ASP.NET Core Razor Pages",
+      "author": "Adam Freeman",
+      "genre": "Backend Development",
+      "publishedYear": 2022,
+      "rating": 4.5,
+      "available": true
+    },
+    {
+      "bookID": 7,
+      "title": "Angular for Enterprise Applications",
+      "author": "Manfred Steyer",
+      "genre": "Enterprise Architecture",
+      "publishedYear": 2023,
+      "rating": 4.8,
+      "available": true,
+      "id": "a9b8"
+    },
+    {
+      "id": "88d9",
+      "title": "Angular UI Development with PrimeNG",
+      "author": "Sudheer Jonna",
+      "genre": "UI Design",
+      "publishedYear": 2022,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "bookID": 9,
+      "title": "Learning Angular for .NET Developers",
+      "author": "Akhilkumar",
+      "genre": "Full-Stack Development",
+      "publishedYear": 2025,
+      "rating": 4.9,
+      "available": true,
+      "id": "426d"
+    },
+    {
+      "bookID": 10,
+      "title": "Learning Angular (4th Edition)",
+      "author": "Brad Green",
+      "genre": "Frontend Frameworks",
+      "publishedYear": 2021,
+      "rating": 4.5,
+      "available": false,
+      "id": "7688"
+    },
+    {
+      "bookID": 11,
+      "title": "MLOPS",
+      "author": "Akhi",
+      "genre": "Education",
+      "publishedYear": 2025,
+      "rating": 4.6,
+      "available": true,
+      "id": "39d7"
+    },
+    {
+      "id": "e380",
+      "title": "Clean Code ",
+      "author": "Akhi",
+      "genre": "Education",
+      "publishedYear": 2025,
+      "rating": 4.9,
+      "available": true
+    },
+    {
+      "id": "0b68",
+      "title": "Guide to Build Copilot Agents",
+      "author": "Akhilkumar",
+      "genre": "Education-AI",
+      "publishedYear": 2025,
+      "rating": 4.9,
+      "available": true
+    },
+    {
+      "id": "670a",
+      "title": "The Art of Being Alone",
+      "author": "Me",
+      "genre": "Self-Love",
+      "publishedYear": 2025,
+      "rating": 5,
+      "available": true
+    }
+  ]
+}

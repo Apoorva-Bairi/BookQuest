@@ -1,0 +1,31 @@
+<div class="update-book-card">
+  <h2>Update Book</h2>
+  <form [formGroup]="updateBookForm" (ngSubmit)="onUpdate()" class="form-card">
+    <label>
+      Title:
+      <input formControlName="title" type="text" />
+    </label>
+    <label>
+      Author:
+      <input formControlName="author" type="text" />
+    </label>
+    <label>
+      Genre:
+      <input formControlName="genre" type="text" />
+    </label>
+    <label>
+      Published Year:
+      <input type="number" formControlName="publishedYear" />
+    </label>
+    <label>
+      Rating:
+      <input type="number" step="0.1" formControlName="rating" min="0" max="5" />
+    </label>
+    <label>
+      Available:
+      <input type="checkbox" formControlName="available" />
+    </label>
+    <button type="submit" [disabled]="updateBookForm.invalid">Update Book</button>
+    <button type="button" class="back-btn" (click)="goBack()">Back to List</button>
+  </form>
+</div>

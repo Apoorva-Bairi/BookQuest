@@ -1,0 +1,18 @@
+<h2>Book List</h2>
+<div class="book-list">
+  <div class="book-card" *ngFor="let book of books">
+    <div class="book-card-header">
+      <strong>{{ book.title }}</strong>
+      <span class="book-card-rating"> {{ book.rating }}⭐ </span>
+    </div>
+    <div class="book-card-body">
+      <div><b>Author:</b> {{ book.author }}</div>
+      <div><b>Genre:</b> {{ book.genre }}</div>
+      <div><b>Year:</b> {{ book.publishedYear }}</div>
+      <div><b>Available:</b> <span [class.available]="book.available">{{ book.available ? 'Yes' : 'No' }}</span></div>
+            <button class="book-card-rating" [routerLink]="['/update-book', book.id]">Update Book</button>
+            <button class="book-card-delete" (click)="deleteBookById(book.id)">Delete  Book</button>
+
+    </div>
+  </div>
+</div>

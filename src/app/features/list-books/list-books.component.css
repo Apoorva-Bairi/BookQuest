@@ -1,0 +1,102 @@
+  .book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem; 
+  margin: 2.5rem 1rem; 
+  padding: 0;
+}
+
+.book-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  padding: 2rem; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 32px rgba(33,150,243,0.18);
+}
+
+.book-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+/* .book-card-rating {
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.35rem 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(25, 118, 210, 0.3);
+} */ 
+ .book-card-rating {
+  display: flex-row;
+  align-items: center;
+  justify-content: space-between; /* number left, star right */
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.35rem 0.9rem;
+  font-size: 1rem;
+  font-weight: 400;
+  box-shadow: 0 2px 6px rgba(25, 118, 210, 0.3);
+  gap: 0.1rem; /* space between number and star */
+}
+
+
+.book-card-body {
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.book-card-body div {
+  margin-bottom: 0.7rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.available {
+  color: #388e3c;
+  font-weight: bold;
+}
+.not-available {
+  color: #ae0707;
+  font-weight: bold;
+}
+
+.book-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.book-card-delete {
+  background: none;
+  border: 1px solid #d32f2f;
+  color: #d32f2f;
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-left: 1rem;
+}
+
+.book-card-delete:hover {
+  background: #d32f2f;
+  color: #fff;
+  transform: scale(1.05);
+}
